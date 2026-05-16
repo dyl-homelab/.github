@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Homelab control docs
+    url: https://github.com/dyl-homelab/homelab-control
+    about: Start here for system maps, inventory, runbooks, and planning.
