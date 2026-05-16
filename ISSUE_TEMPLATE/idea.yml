@@ -1,0 +1,25 @@
+name: Idea
+description: Capture a possible homelab improvement before it becomes planned work.
+title: "Idea: "
+labels: []
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What might be worth building, changing, automating, or documenting?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What pain would this remove or what capability would this add?
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes and links
+    validations:
+      required: false
