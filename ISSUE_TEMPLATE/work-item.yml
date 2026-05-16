@@ -1,0 +1,42 @@
+name: Work item
+description: Track a feature, fix, improvement, or operational task.
+title: ""
+labels: []
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Feature
+        - Fix
+        - Chore
+        - Documentation
+        - Operations
+        - Research
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should be true when this is done?
+      placeholder: Describe the end state in concrete terms.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Links, repo names, routes, services, or notes that matter.
+    validations:
+      required: false
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Break the work into small steps if known.
+      value: |
+        - [ ]
+    validations:
+      required: false
