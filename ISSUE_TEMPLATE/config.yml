@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Homelab control docs
     url: https://github.com/dyl-homelab/homelab-control
     about: Start here for system maps, inventory, runbooks, and planning.
+  - name: Service contract convention
+    url: https://github.com/dyl-homelab/homelab-control/blob/main/docs/service-contracts.md
+    about: Use this when changing routes, deploy facts, volumes, env keys, health checks, or backup behavior.

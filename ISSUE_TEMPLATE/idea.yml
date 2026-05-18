@@ -23,3 +23,14 @@ body:
       label: Notes and links
     validations:
       required: false
+  - type: dropdown
+    id: horizon
+    attributes:
+      label: Horizon
+      description: When should this be reconsidered?
+      options:
+        - Now
+        - Next
+        - Later
+    validations:
+      required: false

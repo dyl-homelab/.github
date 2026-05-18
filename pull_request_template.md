@@ -6,14 +6,21 @@
 
 -
 
+## Scope
+
+Repos, services, routes, volumes, runners, or docs affected:
+
+-
+
 ## Checks
 
 - [ ] Ran the narrowest useful local checks
+- [ ] Validated service contracts if app runtime facts changed
 - [ ] Updated docs, inventory, or runbooks if behavior changed
 - [ ] Considered deploy, backup, and rollback impact
 
 ## Operations notes
 
-Routes, services, secrets, volumes, runners, or manual steps affected:
+Manual steps, secrets, server commands, or follow-up issues:
 
 -

@@ -1,26 +1,43 @@
 # dyl-homelab
 
-Personal homelab control plane, service catalog, and project tracker.
+Private home-server apps, gateway config, operational docs, and project planning
+for a small Tailscale-accessible homelab.
 
-This organization collects the systems that run on the home server, the docs that explain how they fit together, and the work queue for improving them over time.
+The goal is simple: keep the system understandable from GitHub. Repos should
+answer what exists, where it runs, how it is deployed, how it is recovered, and
+what is changing next.
 
-## Main Repositories
+## Start Here
 
-| Repo | Purpose |
+| Need | Start with |
 | --- | --- |
-| [`homelab-control`](https://github.com/dyl-homelab/homelab-control) | Planning hub, documentation, inventory, runbooks, and decisions |
-| [`homelab-network`](https://github.com/dyl-homelab/homelab-network) | Gateway, shared routing, Tailscale Serve, and network entrypoint |
-| [`taskbase`](https://github.com/dyl-homelab/taskbase) | Private task and notes dashboard |
-| [`liftbase`](https://github.com/dyl-homelab/liftbase) | Private strength workout tracker |
+| Understand the system | [`homelab-control`](https://github.com/dyl-homelab/homelab-control) |
+| Change routing or the dashboard | [`homelab-network`](https://github.com/dyl-homelab/homelab-network) |
+| Work on tasks and notes | [`taskbase`](https://github.com/dyl-homelab/taskbase) |
+| Work on strength tracking | [`liftbase`](https://github.com/dyl-homelab/liftbase) |
+
+## Repository Map
+
+| Repo | Role | Source of truth |
+| --- | --- | --- |
+| [`homelab-control`](https://github.com/dyl-homelab/homelab-control) | Planning hub, service inventory, runbooks, decisions, and generated service-contract inventory | System map and operational truth |
+| [`homelab-network`](https://github.com/dyl-homelab/homelab-network) | Caddy gateway, route fanout, Tailscale Serve entrypoint, and dashboard | Shared network edge |
+| [`taskbase`](https://github.com/dyl-homelab/taskbase) | Private task and Markdown notes app | App code, deploy workflow, and `.homelab/service.yml` |
+| [`liftbase`](https://github.com/dyl-homelab/liftbase) | Private strength workout tracker | App code, deploy workflow, and `.homelab/service.yml` |
 
 ## Operating Model
 
-- Issues capture ideas, bugs, chores, and current work.
-- Pull requests capture concrete changes to apps, config, docs, and runbooks.
-- `homelab-control` is the map of the system and the first place to look when something changes.
-- App repos own their own build, deploy, and runtime details.
-- Shared infrastructure repos own cross-service routing, network, and operational conventions.
+- Use issues for ideas, chores, incidents, research, and planned work.
+- Use pull requests for changes to apps, gateway config, docs, inventory, and runbooks.
+- Keep app-owned operational facts in each app repo's `.homelab/service.yml`.
+- Keep shared routing and dashboard behavior in `homelab-network`.
+- Keep system maps, restore notes, deploy conventions, and cross-repo planning in `homelab-control`.
+- Do not commit secrets, production env files, database dumps, or raw backups.
 
-## Current Direction
+## Maintenance Rhythm
 
-Build a small GitOps-style control layer for personal infrastructure: documented, repeatable, recoverable, and easy to reason about from GitHub.
+- Review current work and open issues.
+- Validate service contracts from `homelab-control`.
+- Update service inventory after route, volume, deploy, or backup changes.
+- Add or update a runbook after anything painful or manual.
+- Record decisions when the shape of the homelab changes.
