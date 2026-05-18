@@ -3,6 +3,14 @@ description: Track a feature, fix, improvement, or operational task.
 title: ""
 labels: []
 body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repo or service
+      description: Which repo, service, route, or system area does this touch?
+      placeholder: homelab-control, homelab-network, taskbase, liftbase, /todo
+    validations:
+      required: false
   - type: dropdown
     id: kind
     attributes:
@@ -31,6 +39,17 @@ body:
       description: Links, repo names, routes, services, or notes that matter.
     validations:
       required: false
+  - type: checkboxes
+    id: operational-impact
+    attributes:
+      label: Operational impact
+      description: Check anything that might need docs, inventory, or runbook updates.
+      options:
+        - label: Route, gateway, or tailnet behavior changes
+        - label: Deploy workflow, runner, or server command changes
+        - label: Secret, env var, or config location changes
+        - label: Volume, database, backup, or restore behavior changes
+        - label: App `.homelab/service.yml` contract changes
   - type: textarea
     id: checklist
     attributes:
