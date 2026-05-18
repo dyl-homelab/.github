@@ -13,6 +13,7 @@ what is changing next.
 | --- | --- |
 | Understand the system | [`homelab-control`](https://github.com/dyl-homelab/homelab-control) |
 | Change routing or the dashboard | [`homelab-network`](https://github.com/dyl-homelab/homelab-network) |
+| Manage Uptime Kuma or Pi-hole | [`homelab-services`](https://github.com/dyl-homelab/homelab-services) |
 | Work on tasks and notes | [`taskbase`](https://github.com/dyl-homelab/taskbase) |
 | Work on strength tracking | [`liftbase`](https://github.com/dyl-homelab/liftbase) |
 
@@ -22,6 +23,7 @@ what is changing next.
 | --- | --- | --- |
 | [`homelab-control`](https://github.com/dyl-homelab/homelab-control) | Planning hub, service inventory, runbooks, decisions, and generated service-contract inventory | System map and operational truth |
 | [`homelab-network`](https://github.com/dyl-homelab/homelab-network) | Caddy gateway, route fanout, Tailscale Serve entrypoint, and dashboard | Shared network edge |
+| [`homelab-services`](https://github.com/dyl-homelab/homelab-services) | Uptime Kuma and Pi-hole Docker Compose lifecycle, service docs, and service contracts | Host-network service operations |
 | [`taskbase`](https://github.com/dyl-homelab/taskbase) | Private task and Markdown notes app | App code, deploy workflow, and `.homelab/service.yml` |
 | [`liftbase`](https://github.com/dyl-homelab/liftbase) | Private strength workout tracker | App code, deploy workflow, and `.homelab/service.yml` |
 
@@ -30,7 +32,9 @@ what is changing next.
 - Use issues for ideas, chores, incidents, research, and planned work.
 - Use pull requests for changes to apps, gateway config, docs, inventory, and runbooks.
 - Keep app-owned operational facts in each app repo's `.homelab/service.yml`.
+- Keep multi-service infrastructure contracts in `.homelab/services/` inside the owning repo.
 - Keep shared routing and dashboard behavior in `homelab-network`.
+- Keep Uptime Kuma and Pi-hole lifecycle docs in `homelab-services`.
 - Keep system maps, restore notes, deploy conventions, and cross-repo planning in `homelab-control`.
 - Do not commit secrets, production env files, database dumps, or raw backups.
 
