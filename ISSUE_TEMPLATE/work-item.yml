@@ -8,7 +8,7 @@ body:
     attributes:
       label: Repo or service
       description: Which repo, service, route, or system area does this touch?
-      placeholder: homelab-control, homelab-network, taskbase, liftbase, /todo
+      placeholder: homelab-control, homelab-network, homelab-services, taskbase, liftbase, /pihole
     validations:
       required: false
   - type: dropdown
@@ -49,7 +49,7 @@ body:
         - label: Deploy workflow, runner, or server command changes
         - label: Secret, env var, or config location changes
         - label: Volume, database, backup, or restore behavior changes
-        - label: App `.homelab/service.yml` contract changes
+        - label: App `.homelab/service.yml` or infra `.homelab/services/` contract changes
   - type: textarea
     id: checklist
     attributes:
